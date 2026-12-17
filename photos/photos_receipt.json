@@ -5,18 +5,122 @@
  "matched_name": "Main Street Studios",
  "matched_addr": "506 Main St, Tell City, IN 47586",
  "fid": "0x886efd040cf0bca3:0xb52868463c20cc3d",
- "source": "google-maps-listing",
- "harvested": "2026-12-17T10:00:29-0800",
- "count": 1,
+ "source": "google-maps-listing + facebook-page",
+ "harvested": "2026-12-17T10:00:29-0800 (GBP) / 2026-12-17T11:2x-0800 (FB)",
+ "count": 7,
  "photos": [
   {
    "file": "photo-1.jpg",
    "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhDx0G6cKXvq3ghPxwIyipKtpAWtPoPs8tiYU-n_1pUyu9QqTV0t9VAIA7a_g_PM7La9TuMbQN0Fv2lESfXSaxm5AMECPXmB3UnaAhIL6K8L60UFXrPIGmpcqNCSAraBlfD6DP21znqMc9a=w900-h675-p-k-no",
-   "bytes": 199346,
+   "bytes": 149462,
    "w": 900,
    "h": 675,
-   "sha256": "3d8b06b4308f2494"
+   "sha256": "b18301b9ef321f10",
+   "alt": "Main Street Studios \u2014 GBP listing photo (signage reads MAIN STREET STUDIOS)",
+   "source": "google-maps-listing",
+   "fid": "0x886efd040cf0bca3:0xb52868463c20cc3d"
+  },
+  {
+   "file": "photo-2.jpg",
+   "bytes": 104523,
+   "w": 1280,
+   "h": 1280,
+   "sha256": "82b48b11fedd69a5",
+   "alt": "Main Street Studios styling station with arched mirror and hydraulic chair",
+   "fb_id": "933781089_122129635131299523",
+   "q": 88,
+   "source": "facebook-page",
+   "page_id": "61588985712183"
+  },
+  {
+   "file": "photo-3.jpg",
+   "bytes": 143654,
+   "w": 1280,
+   "h": 853,
+   "sha256": "0eb79c9bb6831fcf",
+   "alt": "Main Street Studios storefront at 506 Main Street, Tell City",
+   "fb_id": "932920609_122128895313299523",
+   "q": 65,
+   "source": "facebook-page",
+   "page_id": "61588985712183"
+  },
+  {
+   "file": "photo-4.jpg",
+   "bytes": 146310,
+   "w": 1280,
+   "h": 1280,
+   "sha256": "9da1a82dda9d9649",
+   "alt": "Main Street Studios interior with decorative mirror and seasonal display",
+   "fb_id": "935412876_122129635083299523",
+   "q": 84,
+   "source": "facebook-page",
+   "page_id": "61588985712183"
+  },
+  {
+   "file": "photo-5.jpg",
+   "bytes": 146447,
+   "w": 1280,
+   "h": 1280,
+   "sha256": "3ab5d915fbed8539",
+   "alt": "Main Street Studios gift bags and woven basket display",
+   "fb_id": "936536903_122129635173299523",
+   "q": 75,
+   "source": "facebook-page",
+   "page_id": "61588985712183"
+  },
+  {
+   "file": "photo-6.jpg",
+   "bytes": 143653,
+   "w": 1000,
+   "h": 1000,
+   "sha256": "799a2d3638debb84",
+   "alt": "Main Street Studios open-house refreshment table",
+   "fb_id": "935079827_122129635101299523",
+   "q": 65,
+   "source": "facebook-page",
+   "page_id": "61588985712183"
+  },
+  {
+   "file": "photo-7.jpg",
+   "bytes": 149705,
+   "w": 1280,
+   "h": 1280,
+   "sha256": "14c431903014abbc",
+   "alt": "Main Street Studios jewelry display table",
+   "fb_id": "934330027_122129635335299523",
+   "q": 75,
+   "source": "facebook-page",
+   "page_id": "61588985712183"
   }
  ],
- "photos_available_on_listing": 1
+ "photos_available_on_listing": 1,
+ "fb_page": {
+  "url": "https://www.facebook.com/profile.php?id=61588985712183",
+  "name": "Main Street Studios",
+  "category": "Beauty Salon",
+  "address": "506 Main Street, Tell City, IN, United States, 47586",
+  "followers": "1.1K",
+  "identity_tie": "VERIFIED 2026-12-17 \u2014 name + category + full address match the shop; photos are the page own posts"
+ },
+ "excluded": [
+  {
+   "fb_id": "933669518_122129634771299523",
+   "reason": "woman with tote bag \u2014 ambiguous personal photo, no business context"
+  },
+  {
+   "fb_id": "935065401_122129635143299523",
+   "reason": "two children outdoors \u2014 personal family photo"
+  },
+  {
+   "fb_id": "936734787_122129635161299523",
+   "reason": "selfie of two people \u2014 personal photo"
+  }
+ ],
+ "notes": [
+  "facebook.com/mainstreetstudios2610 \"Main Street Studios and Gallery\" = DIFFERENT business (2610 N Main St, Omaha NE 68022, art gallery, 5.6K followers) \u2014 NOT this shop; identity advisory from card t_9e658741 resolved as mismatch",
+  "IG hunt: neither candidate handle resolves (main.street.studios, mainstreetstudios709=Summerville) \u2014 web_profile_info 404 both",
+  "GBP re-check 2026-12-17 11:14: still exactly 1 listing photo (FEW-PHOTOS 1/1)",
+  "photo-7 jewelry display carries vendor banner \"& M DESIGNS\" (studio suite vendor) \u2014 kept as available, not in injected top-4",
+  "FB page links main-street-studios.square.site (LIVE, see pitch-card note) \u2014 Home+Team pages only, zero products, placeholder NAP hi@mystore.com/(555) 555-5555"
+ ]
 }

@@ -1,0 +1,22 @@
+{
+ "slug": "main-street-studios-tell-city",
+ "biz": "Main Street Studios",
+ "detail_name": "Main Street Studios",
+ "matched_name": "Main Street Studios",
+ "matched_addr": "506 Main St, Tell City, IN 47586",
+ "fid": "0x886efd040cf0bca3:0xb52868463c20cc3d",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-17T10:00:29-0800",
+ "count": 1,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhDx0G6cKXvq3ghPxwIyipKtpAWtPoPs8tiYU-n_1pUyu9QqTV0t9VAIA7a_g_PM7La9TuMbQN0Fv2lESfXSaxm5AMECPXmB3UnaAhIL6K8L60UFXrPIGmpcqNCSAraBlfD6DP21znqMc9a=w900-h675-p-k-no",
+   "bytes": 199346,
+   "w": 900,
+   "h": 675,
+   "sha256": "3d8b06b4308f2494"
+  }
+ ],
+ "photos_available_on_listing": 1
+}
