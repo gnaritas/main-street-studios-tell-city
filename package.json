@@ -1,0 +1,8 @@
+{
+  "name": "main-street-studios-tell-city-site",
+  "version": "1.0.0",
+  "description": "Main Street Studios — Tell City, IN (t_9e658741) template-v2 static site + contact relay",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" }
+}

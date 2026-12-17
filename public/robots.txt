@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+Sitemap: https://main-street-studios-tell-city-demo.up.railway.app/sitemap.xml
